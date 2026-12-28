@@ -1,0 +1,44 @@
+// NOT executed in the delivery environment (Google/Maven are blocked there). Use Android Studio or Gradle 8.9 + JDK 17.
+plugins { id 'com.android.application' }
+
+def props = new Properties()
+def pf = rootProject.file('keystore/keystore.properties')
+if (pf.exists()) pf.withInputStream { props.load(it) }
+
+// Stage ../web as assets/www
+tasks.register('stageWeb', Copy) { from(rootProject.file('web')); into(layout.buildDirectory.dir('staged/assets/www')) }
+
+android {
+    namespace 'com.hamidyarali.myhealthmaster'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hamidyarali.myhealthmaster'
+        minSdk 24; targetSdk 34
+        def v = new groovy.json.JsonSlurper().parse(rootProject.file('package.json')).version.tokenize('.')*.toInteger()
+        versionCode v[0]*10000 + v[1]*100 + v[2]
+        versionName "${v[0]}.${v[1]}.${v[2]}"
+    }
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = ['java']; res.srcDirs = ['res']
+        assets.srcDirs = [layout.buildDirectory.dir('staged/assets')]
+    }
+    signingConfigs {
+        release {
+            if (props['storeFile']) {
+                storeFile rootProject.file('keystore/' + props['storeFile'])
+                storePassword props['storePassword']; keyAlias props['keyAlias']; keyPassword props['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            // No fallback to the debug key: without keystore.properties the release build fails.
+            if (!props['storeFile']) { gradle.taskGraph.whenReady { g -> if (g.hasTask(':android:assembleRelease') || g.hasTask(':android:bundleRelease')) throw new GradleException('keystore/keystore.properties missing - refusing to sign with the debug key') } }
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+tasks.matching { it.name.startsWith('merge') && it.name.endsWith('Assets') }.configureEach { dependsOn 'stageWeb' }

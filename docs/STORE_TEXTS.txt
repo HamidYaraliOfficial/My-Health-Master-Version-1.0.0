@@ -1,0 +1,91 @@
+=====================================================================
+MY HEALTH MASTER — متن‌های استوری کافه‌بازار و مایکت / Store listing texts
+Package: com.hamidyarali.myhealthmaster · Version 1.0.0 (versionCode 10000)
+Developer / سازنده: Hamid & Hamed Yarali (حمید یارعلی و حامد یارعلی)
+=====================================================================
+(همان متن‌ها برای کافه‌بازار و مایکت قابل استفاده است. در فیلد نام فقط نام برنامه بنویسید؛ قیمت، امتیاز، ایموجی و نماد نگذارید.)
+
+---------------------------------------------------------------------
+نام فارسی برنامه / Persian app name
+---------------------------------------------------------------------
+مدیر سلامت من
+
+---------------------------------------------------------------------
+نام انگلیسی برنامه / English app name
+---------------------------------------------------------------------
+My Health Master
+
+---------------------------------------------------------------------
+توضیحات کوتاه فارسی (حدود ۶۰ نویسه)
+---------------------------------------------------------------------
+پرونده، دارو و شاخص‌های سلامت شما؛ آفلاین، خصوصی و بدون تبلیغ
+
+---------------------------------------------------------------------
+توضیحات کوتاه انگلیسی / English short description (about 55 characters)
+---------------------------------------------------------------------
+Offline health records, medications and vitals tracker
+
+(حد دقیق نویسهٔ توضیح کوتاه در بازار را نمی‌دانم؛ اگر پنل خطا داد، متن را کوتاه‌تر کنید.)
+
+---------------------------------------------------------------------
+توضیحات کامل فارسی
+---------------------------------------------------------------------
+«مدیر سلامت من» یک برنامهٔ کاربردی برای مرتب‌کردن اطلاعات سلامتی است که خودتان وارد می‌کنید؛ برای شما و اعضای خانواده. همهٔ داده‌ها فقط روی گوشی شما می‌ماند. برنامه حساب کاربری، تبلیغ، خرید درون‌برنامه‌ای و مجوز اینترنت ندارد و به‌طور کامل آفلاین کار می‌کند.
+
+امکانات:
+• داشبورد: آخرین مقدار وزن، فشار خون، ضربان قلب، قند خون، خواب و قدم‌ها، داروهای امروز و نوبت بعدی
+• داروها: ثبت نام دارو، دوز طبق نسخه، ساعت‌های مصرف، ثبت «مصرف شد» یا «رد شد» و تاریخچهٔ مصرف
+• پرونده‌های پزشکی: ثبت مشخصات اسناد در دسته‌هایی مثل آزمایش، نسخه، تصویربرداری، بیمه و واکسن، همراه با جستجو
+• آزمایش‌ها: ثبت مقدار، واحد و محدودهٔ مرجعِ چاپ‌شده روی برگهٔ آزمایش (بدون برچسب‌گذاری پزشکی خودکار)
+• شاخص‌های حیاتی: ثبت دستی با اعتبارسنجی، تاریخچه و نمودار روند با نمایش مقدار دقیق هر نقطه
+• نوبت‌ها و پزشکان: ذخیرهٔ پزشکان و فهرست نوبت‌ها با وضعیت
+• دفترچهٔ علائم: ثبت علائم با شدتِ انتخابی خودتان
+• خانواده: پروفایل جدا برای هر عضو با داده‌های کاملاً مستقل
+• تحلیل: نمودارها و خلاصهٔ هفتگی/ماهانه فقط از روی ثبت‌های شما
+• قفل PIN، حالت روشن و تاریک، فارسی (راست‌به‌چپ) و English
+• پشتیبان‌گیری و بازیابی به‌صورت متن، و حذف کامل داده‌ها
+
+نیازمندی: اندروید ۷٫۰ یا بالاتر.
+
+توجه: این برنامه توصیه، تشخیص یا درمان پزشکی ارائه نمی‌دهد. در شرایط اضطراری با اورژانس تماس بگیرید. در این نسخه اعلان سیستمی، اسکن/OCR سند، پیوست فایل، Health Connect و همگام‌سازی ابری وجود ندارد.
+
+---------------------------------------------------------------------
+English full description
+---------------------------------------------------------------------
+My Health Master helps you organise health information that you enter yourself, for you and your family. Everything stays on your phone. The app has no account, no ads, no in-app purchases and no internet permission, and works completely offline.
+
+Features:
+• Dashboard: latest weight, blood pressure, heart rate, glucose, sleep and steps, today's doses and your next appointment
+• Medications: name, dose as prescribed, reminder times, "Taken" / "Skip" logging and dose history
+• Medical records: document details by category (lab, prescription, imaging, insurance, vaccination) with search
+• Lab results: value, unit and the reference range printed on your report (no automatic medical labels)
+• Vital signs: manual entry with validation, history and trend charts with exact values on tap
+• Doctors and appointments: saved doctors and an appointment list with status
+• Symptom journal: your own notes with a severity you choose
+• Family: a separate profile for each member with fully separate data
+• Insights: charts and weekly/monthly summaries built only from what you recorded
+• PIN lock, light and dark theme, Persian (RTL) and English
+• Text-based backup and restore, and complete data deletion
+
+Requires Android 7.0 or later.
+
+Note: this app does not give medical advice, diagnosis or treatment. In an emergency contact local emergency services. This version does not include system notifications, document scanning/OCR, file attachments, Health Connect or cloud sync.
+
+---------------------------------------------------------------------
+یادداشت برای بررسی‌کنندهٔ بازار / Note for the store reviewer
+---------------------------------------------------------------------
+نام بسته: com.hamidyarali.myhealthmaster — نسخه ۱٫۰٫۰ (versionCode 10000)
+امضا: کلید ریلیز اختصاصی (CN=Hamid Yarali, OU=MyHealthMaster)، RSA 4096، v1+v2+v3؛ گواهی دیباگ نیست.
+مجوزها: هیچ. اینترنت: ندارد. جمع‌آوری داده: ندارد؛ همهٔ داده‌ها فقط در حافظهٔ خصوصی برنامه می‌ماند.
+محتوا: کاملاً اورجینال؛ فونت‌های Vazirmatn و Inter (مجوز SIL OFL) داخل برنامه است.
+تست سریع: باز کردن برنامه ← مرور معرفی ← وارد کردن یک نام ← «امتحان با داده‌های نمایشی» (پروفایل نمایشی با برچسب Demo ساخته می‌شود) ← مرور پنج تب پایین. حذف پروفایل نمایشی: پروفایل ← مرکز حریم خصوصی.
+Reviewer note (EN): No permissions, no network access, no data collection, original content, signed with a dedicated release key (not the debug certificate). Quick test: open → continue → enter a name → "Explore with demo data" → browse the 5 tabs. Remove demo: Profile → Privacy Center.
+
+---------------------------------------------------------------------
+تصاویر / Screenshots
+---------------------------------------------------------------------
+پوشهٔ Screenshots: ۷ تصویر فارسی و ۷ تصویر انگلیسی با اندازهٔ ۱۶۰۰×۹۰۰ (افقی). برای ۹۰۰×۱۶۰۰ (عمودی) در صورت نیاز بازار، تصاویر را بچرخانید/برش بزنید یا بگویید نسخهٔ عمودی بسازم.
+این تصاویر از خود برنامه با داده‌های Demo و در مرورگر شبیه‌سازی گوشی ساخته شده‌اند؛ عکس از گوشی واقعی نیستند.
+آیکون: Logo/logo-512.png (۵۱۲×۵۱۲) و logo-1024.png
+
+یادآوری قوانین بازار: انتشار حداکثر ۳ روز کاری پس از ارسال (پنجشنبه و جمعه کاری نیست)؛ پیام‌ها به ایمیل ثبت‌نام توسعه‌دهنده می‌آید؛ رده‌بندی سنی را خودتان انتخاب می‌کنید.
